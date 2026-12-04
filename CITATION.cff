@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the manuscript."
+authors:
+  - family-names: Wang
+    given-names: Xiaoshuai
+  - family-names: Meng
+    given-names: Yuechuan
+  - family-names: Wu
+    given-names: Jing
+  - family-names: Hui
+    given-names: Lei
+title: "p53-IHC glioma single-cell and dependency analyses"
+version: 1.0.0
+date-released: 2026-12-04
+license: MIT
